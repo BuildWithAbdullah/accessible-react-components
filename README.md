@@ -1,4 +1,24 @@
+<p align="center">
+  <img src=".github/assets/banner.png" alt="Accessible React Components: ARIA patterns with keyboard behaviour tested" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/BuildWithAbdullah/accessible-react-components/actions/workflows/ci.yml"><img src="https://github.com/BuildWithAbdullah/accessible-react-components/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c6f24e?labelColor=0b0e11" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/node-%3E%3D20-c6f24e?labelColor=0b0e11" alt="Node 20 or newer">
+  <a href="https://webwrightlabs.com"><img src="https://img.shields.io/badge/by-Webwright%20Labs-c6f24e?labelColor=0b0e11" alt="Built at Webwright Labs"></a>
+</p>
+
 # accessible-react-components
+
+**What it is.** Dialog, disclosure, tabs, combobox, menu button and toast, built to the ARIA Authoring Practices, each shipped as it usually arrives and corrected.<br>
+**Who it is for.** React and TypeScript teams who want components that pass a keyboard and screen reader review, with tests that prove it.<br>
+**Try it.** `npm install && npm run demo`
+
+<p align="center">
+  <img src=".github/assets/demo.png" alt="Terminal output of npm run demo: every keyboard and ARIA audit fails on the component as it usually ships and passes on the corrected one." width="100%">
+</p>
+
 
 Six React and TypeScript components built to the ARIA Authoring Practices,
 with the keyboard behaviour each pattern requires tested rather than

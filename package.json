@@ -15,7 +15,8 @@
     "check": "npm test && npm run verify && npm run verify:verdicts",
     "verify:verdicts": "npm run build && node tools/audit-verdicts.mjs",
     "count": "node tools/count-tests.mjs",
-    "tracked": "node tools/tracked.mjs"
+    "tracked": "node tools/tracked.mjs",
+    "demo": "npm run build && node tools/demo.mjs"
   },
   "peerDependencies": {
     "react": ">=18",
