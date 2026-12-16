@@ -13,7 +13,7 @@
  */
 import { useState } from 'react';
 
-const CITIES = ['Lahore', 'Karachi', 'Islamabad', 'Peshawar', 'Quetta', 'Multan'];
+const CITIES = ['Dallas', 'Boston', 'Atlanta', 'Denver', 'Austin', 'Phoenix'];
 
 export default function Example() {
   const [query, setQuery] = useState('');

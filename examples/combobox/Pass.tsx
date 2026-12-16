@@ -8,7 +8,7 @@ export default function Example() {
   return (
     <Combobox
       label="City"
-      options={['Lahore', 'Karachi', 'Islamabad', 'Peshawar', 'Quetta', 'Multan']}
+      options={['Dallas', 'Boston', 'Atlanta', 'Denver', 'Austin', 'Phoenix']}
     />
   );
 }

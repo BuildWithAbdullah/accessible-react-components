@@ -20,7 +20,7 @@ describe('combobox, beyond the audits', () => {
     const { ctx, unmount, input } = await combobox();
     await ctx.type(input, 'la');
     const labels = ctx.qa('[role="option"]').map((option) => option.textContent);
-    assert.deepEqual(labels, ['Lahore', 'Islamabad']);
+    assert.deepEqual(labels, ['Dallas', 'Atlanta']);
     await unmount();
   });
 
@@ -35,14 +35,14 @@ describe('combobox, beyond the audits', () => {
     const { ctx, unmount, input } = await combobox();
     await ctx.press(input, 'ArrowDown');
     assert.equal(input.getAttribute('aria-expanded'), 'true');
-    assert.equal(ctx.target(input, 'aria-activedescendant').textContent, 'Lahore');
+    assert.equal(ctx.target(input, 'aria-activedescendant').textContent, 'Dallas');
     await unmount();
   });
 
   it('enters the list from the bottom on Up arrow', async () => {
     const { ctx, unmount, input } = await combobox();
     await ctx.press(input, 'ArrowUp');
-    assert.equal(ctx.target(input, 'aria-activedescendant').textContent, 'Multan');
+    assert.equal(ctx.target(input, 'aria-activedescendant').textContent, 'Phoenix');
     await unmount();
   });
 
@@ -52,21 +52,21 @@ describe('combobox, beyond the audits', () => {
     await ctx.press(input, 'ArrowDown');
     const selected = ctx.qa('[role="option"][aria-selected="true"]');
     assert.equal(selected.length, 1);
-    assert.equal(selected[0].textContent, 'Karachi');
+    assert.equal(selected[0].textContent, 'Boston');
     await unmount();
   });
 
   it('commits on a pointer press without letting the field lose focus first', async () => {
     const { ctx, unmount, input } = await combobox();
     await ctx.focus(input);
-    await ctx.type(input, 'kar');
+    await ctx.type(input, 'bos');
     const option = ctx.q('[role="option"]');
     const event = new win.MouseEvent('mousedown', { bubbles: true, cancelable: true, view: win });
     await act(async () => {
       option.dispatchEvent(event);
     });
     assert.equal(event.defaultPrevented, true, 'mousedown was not prevented, so the field blurs');
-    assert.equal(ctx.q(fixture.input).value, 'Karachi');
+    assert.equal(ctx.q(fixture.input).value, 'Boston');
     await unmount();
   });
 
