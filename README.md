@@ -13,12 +13,22 @@
 
 **What it is.** Dialog, disclosure, tabs, combobox, menu button and toast, built to the ARIA Authoring Practices, each shipped as it usually arrives and corrected.<br>
 **Who it is for.** React and TypeScript teams who want components that pass a keyboard and screen reader review, with tests that prove it.<br>
-**Try it.** `npm install && npm run demo`
+**Try it.** [Open the live gallery](https://buildwithabdullah.github.io/accessible-react-components/), or `npm install && npm run demo`
 
 <p align="center">
   <img src=".github/assets/demo.png" alt="Terminal output of npm run demo: every keyboard and ARIA audit fails on the component as it usually ships and passes on the corrected one." width="100%">
 </p>
 
+
+## See it run
+
+**[Open the live gallery](https://buildwithabdullah.github.io/accessible-react-components/)**: every pair mounted side by side, the version that usually ships next to the corrected one, so you can press the keys yourself. One button then runs every behavioural audit in the suite, unchanged, against fresh copies of both versions in your own browser, and shows every verdict with the reason it gave.
+
+<p align="center">
+  <img src=".github/assets/gallery.png" alt="The live gallery after a full run: every audit passes on the corrected components and every one catches the shipped versions. Below, the dialog pair side by side, the corrected dialog open with focus on its first field, and the audit list with Fails and Passes for each version." width="100%">
+</p>
+
+The gallery is built by `npm run site` and deployed by the Gallery workflow only after the tests pass.
 
 Six React and TypeScript components built to the ARIA Authoring Practices,
 with the keyboard behaviour each pattern requires tested rather than

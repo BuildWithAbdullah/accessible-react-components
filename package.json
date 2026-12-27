@@ -16,7 +16,8 @@
     "verify:verdicts": "npm run build && node tools/audit-verdicts.mjs",
     "count": "node tools/count-tests.mjs",
     "tracked": "node tools/tracked.mjs",
-    "demo": "npm run build && node tools/demo.mjs"
+    "demo": "npm run build && node tools/demo.mjs",
+    "site": "npm run build && node tools/build-site.mjs"
   },
   "peerDependencies": {
     "react": ">=18",
@@ -25,6 +26,7 @@
   "devDependencies": {
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.25.12",
     "jsdom": "^25.0.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
